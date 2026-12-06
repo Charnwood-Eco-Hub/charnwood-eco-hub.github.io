@@ -9,7 +9,7 @@ collection: workshops-and-events
 date: 2026-12-05
 released: true
 tags:
-- upcoming
+- archive
 ---
 # Charnwood Eco Hub Rag Wreath Workshop
 
