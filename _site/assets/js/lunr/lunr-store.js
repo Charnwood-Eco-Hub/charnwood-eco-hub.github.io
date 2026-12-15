@@ -673,7 +673,7 @@ var store = [{
       },{
         "title": "Charnwood Eco Hub Christmas Gnome Workshop",
         "excerpt":"Charnwood Eco Hub Christmas Gnome Workshop   Join us on Saturday 12th December 2026 at Charnwood Eco Hub, 7-8 Baxter Gate, Loughborough, LE11 1TG from 11am-1pm, get knotting and create your very own adorable macramé gnome!   In this fun, hands-on workshop, children will learn simple macramé techniques to make a colourful gnome to take home – a great introduction to crafting that’s perfect for budding makers £5 per child (an adult must stay)   You can book your place by scanning the QR code on the poster or click here.      ","categories": [],
-        "tags": ["upcoming"],
+        "tags": ["archive"],
         "url": "/workshops-and-events/christmas-gnome-workshop-dec26/",
         "teaser": "/assets/img/thumbs/christmas-gnome-workshop-poster-dec26.png"
       },{
