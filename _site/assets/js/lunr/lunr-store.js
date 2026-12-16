@@ -679,7 +679,7 @@ var store = [{
       },{
         "title": "Charnwood Eco Hub Sari Necklace Workshop",
         "excerpt":"Charnwood Eco Hub Sari Necklace Workshop   Join us on Wednesday 16th December 2026 at Charnwood Eco Hub, 7-8 Baxter Gate, Loughborough, LE11 1TG from 5.30pm-7.30pm and learn how to make your very own, lovely, hand sewn, unique necklace, using beautiful colourful sari fabric. All materials provided. £10/£15.   You can book your place by scanning the QR code on the poster or click here.      ","categories": [],
-        "tags": ["upcoming"],
+        "tags": ["archive"],
         "url": "/workshops-and-events/sari-necklace-workshop-dec26/",
         "teaser": "/assets/img/thumbs/sari-necklace-workshop-poster-dec26.png"
       },{
