@@ -3,6 +3,10 @@ layout: single
 ---
 {%- assign entries_layout = page.entries_layout | default: 'list' -%}
 <div class="homepage_container">
+	<h1>We're closed right now for the Xmas break, but will be back open again on 6th January 2027!</h1>
+</div>
+
+<div class="homepage_container">
   <div><p><b>Charnwood Eco Hub is a not-for-profit, shared community hub based in Loughborough. Our aim is to provide a space to meet, make, fix, create and share sustainable ideas and resources.</b></p></div>
 </div>
 
@@ -23,9 +27,10 @@ layout: single
 
 <div class="homepage_container">
   <div class="grid__item" style="width:100%"><hr/></div>
-  <div style="width:100%"><h1>New Opening Hours</h1></div>
-  <p>From Monday 2nd November 2026, we’re making a few changes to our opening hours!</p>
-      <p>  Our new opening hours will be:</p>
+  <div style="width:100%"><h1>Opening Hours</h1></div>
+  <p>
+We're closed right now for the Xmas break, but will be back open again on 6th January 2027!</p>
+      <p>  Our opening hours are:</p>
       <p>
           🗓️Wednesday: 4pm–8pm<br/>
           🗓️Thursday: 10am–2pm<br/>
@@ -39,26 +44,26 @@ layout: single
 
 <div class="homepage_container">
   <div class="grid__item" style="width:100%"><hr/></div>
-  <div style="width:100%"><h1>Charnwood Eco Hub Projects</h1></div>
+  <div class="grid__item" style="width:100%"><h1>Charnwood Eco Hub Projects</h1></div>
   <div class="entries-grid">
     {%- include documents-collection-tagged.html collection='projects' sort_by=page.sort_by sort_order='ascending' type=entries_layout tag='project' maxitems=4 -%}
   </div>
-  <div><a href="/projects">More &raquo;</a></div>
+  <div class="grid__item"><a href="/projects">More &raquo;</a></div>
 </div>
 
 <div class="homepage_container">
   <div class="grid__item" style="width:100%"><hr/></div>
-  <div style="width:100%"><h1>News, Workshops and Events</h1></div>
+  <div class="grid__item" style="width:100%"><h1>News, Workshops and Events</h1></div>
   <div class="entries-grid">
     {%- include documents-collection-tagged.html collection='news' sort_by=page.sort_by sort_order=page.sort_order type=entries_layout maxitems=1 -%}
     {%- include documents-collection-tagged.html collection='workshops-and-events' sort_by=page.sort_by sort_order='ascending' type=entries_layout tag='upcoming' maxitems=3 -%}
   </div>
-  <div><a href="/workshops-and-events">More &raquo;</a></div>
+  <div class="grid__item"><a href="/workshops-and-events">More &raquo;</a></div>
 </div>
 
 <div class="homepage_container">
   <div class="grid__item" style="width:100%"><hr/></div>
-  <div style="width:100%"><h1>Location and Contact Details</h1></div>
+  <div class="grid__item" style="width:100%"><h1>Location and Contact Details</h1></div>
   <div class="entries-grid">
     <div class="grid__item">
       📍 <b>Address:</b><br/>

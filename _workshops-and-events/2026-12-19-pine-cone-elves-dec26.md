@@ -9,7 +9,7 @@ collection: workshops-and-events
 date: 2026-12-19
 released: true
 tags:
-- upcoming
+- archive
 ---
 # Pine Cone Elf Workshop
 
